@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+pytesseract
+Pillow
+
+# python -m pip install -r requirements.txt
